@@ -22,6 +22,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0905-sort-array-by-parity](https://github.com/k-arn-av/Leetcode/tree/master/0905-sort-array-by-parity) |
 | [1004-max-consecutive-ones-iii](https://github.com/k-arn-av/Leetcode/tree/master/1004-max-consecutive-ones-iii) |
 | [1046-last-stone-weight](https://github.com/k-arn-av/Leetcode/tree/master/1046-last-stone-weight) |
+| [2150-find-all-lonely-numbers-in-the-array](https://github.com/k-arn-av/Leetcode/tree/master/2150-find-all-lonely-numbers-in-the-array) |
 | [3522-calculate-score-after-performing-instructions](https://github.com/k-arn-av/Leetcode/tree/master/3522-calculate-score-after-performing-instructions) |
 ## Hash Table
 |  |
@@ -35,6 +36,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0347-top-k-frequent-elements](https://github.com/k-arn-av/Leetcode/tree/master/0347-top-k-frequent-elements) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/k-arn-av/Leetcode/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0904-fruit-into-baskets](https://github.com/k-arn-av/Leetcode/tree/master/0904-fruit-into-baskets) |
+| [2150-find-all-lonely-numbers-in-the-array](https://github.com/k-arn-av/Leetcode/tree/master/2150-find-all-lonely-numbers-in-the-array) |
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/k-arn-av/Leetcode/tree/master/3090-maximum-length-substring-with-two-occurrences) |
 | [3522-calculate-score-after-performing-instructions](https://github.com/k-arn-av/Leetcode/tree/master/3522-calculate-score-after-performing-instructions) |
 ## Two Pointers
@@ -118,6 +120,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0347-top-k-frequent-elements](https://github.com/k-arn-av/Leetcode/tree/master/0347-top-k-frequent-elements) |
+| [2150-find-all-lonely-numbers-in-the-array](https://github.com/k-arn-av/Leetcode/tree/master/2150-find-all-lonely-numbers-in-the-array) |
 ## Quickselect
 |  |
 | ------- |
